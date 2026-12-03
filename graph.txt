@@ -1,0 +1,7 @@
+# Directed edges: source target. A single name declares a vertex.
+A B
+A C
+B C
+C A
+C D
+E
